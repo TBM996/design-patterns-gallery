@@ -1,78 +1,79 @@
-<<<<<<< HEAD
-# AI-Project
-做一些AI的测试、小工具、网页等
-=======
-# React + TypeScript + Vite
+# 设计模式图鉴 (Design Patterns Gallery)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+一个交互式的设计模式学习网站，使用 React + TypeScript + Vite 构建，支持亮色/暗色主题切换。
 
-Currently, two official plugins are available:
+🌐 **在线访问**：[https://TBM996.github.io/design-patterns-gallery/](https://TBM996.github.io/design-patterns-gallery/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 📖 内容
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+收录 **16 种**经典 GoF 设计模式，每种模式均提供：
+- 📝 简洁的定义说明
+- 🎭 生活化的类比场景
+- 🧩 适用场景举例
+- 💻 TypeScript 代码示例与注释
 
-## Expanding the ESLint configuration
+### 创建型模式 (Creational)
+| 模式 | 说明 |
+|------|------|
+| 单例模式 Singleton | 保证一个类仅有一个实例 |
+| 工厂方法模式 Factory Method | 让子类决定实例化哪一个类 |
+| 抽象工厂模式 Abstract Factory | 创建相关对象的家族 |
+| 建造者模式 Builder | 分步骤构建复杂对象 |
+| 原型模式 Prototype | 通过复制创建新对象 |
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 结构型模式 (Structural)
+| 模式 | 说明 |
+|------|------|
+| 适配器模式 Adapter | 让不兼容的接口协同工作 |
+| 装饰器模式 Decorator | 动态地给对象添加职责 |
+| 代理模式 Proxy | 为对象提供代理以控制访问 |
+| 外观模式 Facade | 为子系统提供统一入口 |
+| 桥接模式 Bridge | 将抽象与实现分离 |
+| 组合模式 Composite | 将对象组合成树形结构 |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 行为型模式 (Behavioral)
+| 模式 | 说明 |
+|------|------|
+| 观察者模式 Observer | 定义对象间的一对多依赖 |
+| 策略模式 Strategy | 定义算法族并使它们可互换 |
+| 状态模式 State | 根据状态改变对象的行为 |
+| 命令模式 Command | 将请求封装为对象 |
+| 迭代器模式 Iterator | 顺序访问集合元素 |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ 技术栈
+
+- **React 19** + **TypeScript**
+- **Vite 7** - 构建工具
+- **Tailwind CSS 3** - 样式
+- **Framer Motion** - 动画
+- **React Router DOM 7** - 路由
+- **React Syntax Highlighter** - 代码高亮
+- **Fuse.js** - 模糊搜索
+
+---
+
+## 🚀 本地运行
+
+```bash
+# 安装依赖
+npm install
+
+# 启动开发服务器
+npm run dev
+
+# 构建生产版本
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📦 部署
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
->>>>>>> 9f1bb1e (推送)
+详细部署说明请参考 [DEPLOY.md](./DEPLOY.md)，支持：
+- 🐳 Docker 部署
+- ⚙️ Nginx 直接部署
+- ☁️ GitHub Pages（自动 CI/CD）
